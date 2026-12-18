@@ -1,0 +1,14 @@
+# 개인 매매 데이터: 절대 커밋하지 않음
+data/
+inbox/
+notes/
+reports/
+.env
+__pycache__/
+*.db
+*.db-wal
+*.db-shm
+*.csv
+*.xlsx
+*.xls
+demo/
