@@ -3,6 +3,8 @@ data/
 inbox/
 notes/
 reports/
+# 각자 PC의 증권사 변환기와 원본 파일
+local/
 .env
 __pycache__/
 *.db
